@@ -1,0 +1,6 @@
+# Истории → вертикальные ролики
+# Python 3.10+
+# ffmpeg, ffprobe и yt-dlp должны быть в PATH
+# whisper.cpp кладётся в bin/, модель — в models/ (см. README)
+
+requests>=2.31

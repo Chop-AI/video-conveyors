@@ -1,0 +1,6 @@
+moviepy==2.2.1
+yt-dlp
+pillow
+numpy
+imageio-ffmpeg
+edge-tts

@@ -1,0 +1,17 @@
+# Секреты — никогда не коммитим
+secrets.json
+
+# Тяжёлые артефакты (качаются/генерируются)
+raw_audio/
+raw_backgrounds/
+models/
+bin/
+work/
+transcripts/
+instructions/
+ready_videos/
+archive/
+logs/
+sources_state/
+__pycache__/
+*.pyc

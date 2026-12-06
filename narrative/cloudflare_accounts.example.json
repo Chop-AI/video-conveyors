@@ -1,0 +1,15 @@
+{
+  "active_index": 0,
+  "accounts": [
+    {
+      "name": "cf_main",
+      "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
+      "api_token": "YOUR_WORKERS_AI_API_TOKEN"
+    },
+    {
+      "name": "cf_alt_1",
+      "account_id": "SECOND_ACCOUNT_ID",
+      "api_token": "SECOND_TOKEN"
+    }
+  ]
+}

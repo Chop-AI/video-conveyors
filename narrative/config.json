@@ -1,0 +1,61 @@
+{
+  "base_dir": ".",
+  "scripts_inbox": "scripts_inbox",
+  "scripts_archive": "scripts_archive",
+  "input_work_dir": "input_work",
+  "input_dir": "input",
+  "montage_work_dir": "montage_work",
+  "ready_dir": "Ready_Videos",
+  "archive_dir": "archive",
+  "bgm_dir": "bgm",
+  "bgm_volume": 0.012,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "shorts_width": 1080,
+  "shorts_height": 1920,
+  "ken_burns_zoom": 1.28,
+  "motion_bias_punch": true,
+  "video_bitrate": "8M",
+  "audio_bitrate": "192k",
+  "shorts_bgm_volume": 0.01,
+  "bgm_speed_min": 1.15,
+  "bgm_speed_max": 1.32,
+  "captions_srt": true,
+  "captions_shorts_burn": true,
+  "caption_fontsize_shorts": 72,
+  "caption_max_words": 6,
+  "shorts_revideo": true,
+  "channel_turn_file": "channel_turn.json",
+  "voices": {
+    "ShadowMind": {
+      "voice": "en-US-BrianNeural",
+      "rate": "+11%",
+      "pitch": "+2Hz",
+      "volume": "+8%"
+    },
+    "BrainForge": {
+      "voice": "en-US-GuyNeural",
+      "rate": "+13%",
+      "pitch": "+3Hz",
+      "volume": "+9%"
+    }
+  },
+  "characters_dir": "characters",
+  "image_provider": "flow",
+  "flow": {
+    "accounts_file": "flow_accounts.json",
+    "timeout_sec": 180,
+    "pause_sec": 1.0,
+    "channel_character": {
+      "ShadowMind": "Julian",
+      "BrainForge": "Marcus"
+    }
+  },
+  "flow_daily_budget": {
+    "enabled": true,
+    "long_per_channel": 1,
+    "short_per_channel": 1,
+    "tz": "Europe/Moscow"
+  }
+}

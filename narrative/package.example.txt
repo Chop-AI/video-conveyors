@@ -1,0 +1,57 @@
+###PACKAGE###
+CHANNEL: ShadowMind
+TITLE: They Control You Without Saying a Word
+DESCRIPTION:
+Most people lose conversations before they speak. This video breaks down the silent signals of control and how to spot them early.
+
+Keywords: dark psychology, silent manipulation, body language, control, influence
+Tags: dark psychology, manipulation, body language, influence, mind games
+Hashtags: #psychology #manipulation #mindset
+
+THUMBNAIL_PROMPT:
+@Julian standing still, calm unreadable face, hand-drawn 2D digital illustration matching the character reference, indie graphic novel art, clean ink outlines, soft cel shading, textured off-white parchment background, muted earthy and slate colors, simple readable composition, NOT a photo, NOT photorealistic, NOT cinematic live-action, NOT 3D render, no neon, no cyberpunk, cooler slate shadows, tense quiet psychological mood, large bold text "SILENT CONTROL", 16:9 horizontal YouTube thumbnail composition
+
+SCENE_COUNT: 3
+
+IMAGE_PROMPT_1:
+@Julian leaning forward across a table, listening intently, hand-drawn 2D digital illustration matching the character reference, indie graphic novel art, clean ink outlines, soft cel shading, textured off-white parchment background, muted earthy and slate colors, simple readable composition, NOT a photo, NOT photorealistic, NOT cinematic live-action, NOT 3D render, no neon, no cyberpunk, cooler slate shadows, tense quiet psychological mood
+
+IMAGE_PROMPT_2:
+@Julian sitting back with a small knowing smile after a pause, hand-drawn 2D digital illustration matching the character reference, indie graphic novel art, clean ink outlines, soft cel shading, textured off-white parchment background, muted earthy and slate colors, simple readable composition, NOT a photo, NOT photorealistic, NOT cinematic live-action, NOT 3D render, no neon, no cyberpunk, cooler slate shadows, tense quiet psychological mood
+
+IMAGE_PROMPT_3:
+@Julian walking away looking back over his shoulder, hand-drawn 2D digital illustration matching the character reference, indie graphic novel art, clean ink outlines, soft cel shading, textured off-white parchment background, muted earthy and slate colors, simple readable composition, NOT a photo, NOT photorealistic, NOT cinematic live-action, NOT 3D render, no neon, no cyberpunk, cooler slate shadows, tense quiet psychological mood
+
+SCRIPT_1:
+Most people never notice the moment they lose control of a conversation.
+SCRIPT_2:
+The shift is quiet. A pause. A look. And suddenly you are no longer leading.
+SCRIPT_3:
+You are being led. And the person doing it barely raised their voice.
+
+###SHORTS###
+SHORTS_TITLE: They Control You Without Saying a Word
+SHORTS_DESCRIPTION:
+Quiet people take control. The full breakdown is in the long video.
+
+Keywords: silent control, dark psychology, shorts
+Tags: dark psychology, manipulation, silent control
+Hashtags: #psychology #manipulation #shorts
+
+SHORTS_THUMBNAIL_PROMPT:
+@Julian close-up calm unreadable face filling the frame, large bold text "SILENT?", hand-drawn 2D digital illustration matching the character reference, indie graphic novel art, clean ink outlines, soft cel shading, textured off-white parchment background, muted earthy and slate colors, simple readable composition, NOT a photo, NOT photorealistic, NOT cinematic live-action, NOT 3D render, no neon, no cyberpunk, cooler slate shadows, tense quiet psychological mood, vertical 9:16 phone composition, subject large and centered
+
+SHORTS_SCENE_COUNT: 3
+
+SHORTS_1:
+IMAGE: 1
+SCRIPT: You are not being convinced. You are being managed.
+
+SHORTS_2:
+IMAGE: 2
+SCRIPT: The pause is the trap. And almost nobody sees it coming.
+
+SHORTS_3:
+IMAGE: 3
+SCRIPT: The full breakdown is in the long video.
+###END###

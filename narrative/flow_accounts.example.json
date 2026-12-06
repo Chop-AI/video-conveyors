@@ -1,0 +1,11 @@
+{
+  "api_token": "YOUR_USEAPI_TOKEN",
+  "email": "your-pro@gmail.com",
+  "model": "nano-banana-pro",
+  "aspect_ratio": "16:9",
+  "count": 1,
+  "characters": {
+    "Julian": "PASTE_character_id_FROM_LIST",
+    "Marcus": "PASTE_character_id_FROM_LIST"
+  }
+}

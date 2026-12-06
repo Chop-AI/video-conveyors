@@ -1,0 +1,4 @@
+moviepy>=2.1
+aiogram>=3.13
+imageio-ffmpeg
+pillow

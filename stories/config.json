@@ -1,0 +1,139 @@
+{
+  "base_dir": "Konveir 6",
+  "raw_audio_dir": "raw_audio",
+  "raw_backgrounds_dir": "raw_backgrounds",
+  "transcripts_dir": "transcripts",
+  "instructions_dir": "instructions",
+  "work_dir": "work",
+  "ready_dir": "ready_videos",
+  "archive_dir": "archive",
+  "logs_dir": "logs",
+  "sources_state_dir": "sources_state",
+  "models_dir": "models",
+  "bin_dir": "bin",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "yt_dlp": "yt-dlp",
+  "python": "python",
+  "whisper_exe": "bin/whisper-cli.exe",
+  "whisper_model": "models/ggml-small.bin",
+  "sources": {
+    "channels": [
+      {
+        "id": "@upvotefamily",
+        "name": "Апвоут",
+        "url": "https://www.youtube.com/@upvotefamily"
+      },
+      {
+        "id": "@tuchniyzhab",
+        "name": "Тучный жаб",
+        "url": "https://www.youtube.com/@tuchniyzhab"
+      }
+    ],
+    "max_videos_per_scan": 40,
+    "candidate_limit": 12,
+    "select_count": 1,
+    "background_queries": [
+      "ytsearch8:4K night city drone footage high bitrate",
+      "ytsearch8:4K milky way stars timelapse",
+      "ytsearch8:4K dark ocean waves aerial",
+      "ytsearch8:4K fog forest cinematic"
+    ],
+    "background_max_per_scan": 2,
+    "background_max_sec": 720
+  },
+  "jetapi": {
+    "base_url": "https://jetapi.org/v1",
+    "api_key_env": "JETAPI_API_KEY",
+    "model": "minimax-m3.1-flash",
+    "timeout_sec": 240,
+    "max_retries": 3,
+    "max_tokens": 4000,
+    "temperature": 0.2,
+    "reasoning_effort": "low"
+  },
+  "whisper": {
+    "language": "ru",
+    "model": "base",
+    "threads": 2,
+    "word_timestamps": true,
+    "beam_size": 5,
+    "no_prints": true,
+    "prompt": "Это связная история на русском языке. Фразы заканчиваются точкой, вопросом или восклицанием.",
+    "punctuate": true
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "part_min_sec": 60,
+    "part_max_sec": 0,
+    "video_bitrate": "8M",
+    "audio_bitrate": "192k",
+    "encoder": "libx264",
+    "preset": "veryfast"
+  },
+  "subtitles": {
+    "enabled": true,
+    "font_name": "Arial",
+    "font_size": 56,
+    "bold": true,
+    "primary_color": "&H0046DCFA",
+    "secondary_color": "&H00FFFFFF",
+    "center_offset_y": 140,
+    "card_color": "&HFF000000",
+    "card_border_color": "&H00FFFFFF",
+    "card_border_width": 4,
+    "margin_v": 320,
+    "max_chars_per_line": 30,
+    "max_lines": 2,
+    "uppercase": false,
+    "overlay": {
+      "enabled": true,
+      "vignette": "PI/3.6",
+      "dim": 0.28
+    }
+  },
+  "title_badge": {
+    "enabled": true,
+    "font_name": "Arial",
+    "font_size": 46,
+    "part_font_size": 42,
+    "text_color": "&H00FFFFFF",
+    "accent_color": "&H00E8B84B",
+    "card_color": "&HFF16181D",
+    "card_border_color": "&H00FFFFFF",
+    "card_border_width": 3,
+    "card_pad": 18,
+    "margin_left": 30,
+    "margin_top": 40,
+    "max_chars_per_line": 26
+  },
+  "audio_fx": {
+    "pitch_min": 0.97,
+    "pitch_max": 1.03,
+    "tempo_min": 0.97,
+    "tempo_max": 1.03,
+    "loudness_normalize": true,
+    "bg_volume": 0.02,
+    "bg_speed_min": 1.0,
+    "bg_speed_max": 1.05,
+    "bg_random_start": true
+  },
+  "metadata": {
+    "platforms": [
+      "tiktok",
+      "instagram"
+    ],
+    "hashtags": [
+      "#реддит",
+      "#истории",
+      "#апвоут",
+      "#реддитистории"
+    ]
+  },
+  "telegram": {
+    "port": 8081,
+    "skip_dirs": []
+  }
+}
